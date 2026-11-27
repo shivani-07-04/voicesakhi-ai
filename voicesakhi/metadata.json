@@ -1,0 +1,6 @@
+{
+  "name": "VoiceSakhi",
+  "description": "AI Voice Assistant for Indian Farmers with multilingual voice and text support in Telugu, Hindi, and English, crop disease photo guidance, and seasonal farming tips.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
